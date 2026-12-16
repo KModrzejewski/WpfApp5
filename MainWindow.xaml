@@ -1,0 +1,59 @@
+﻿<Window x:Class="WpfApp5.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp5"
+        mc:Ignorable="d"
+        Title="Lista zadań" Height="450" Width="800">
+
+    <Grid Margin="20">
+        <Border BorderBrush="Black"  
+                BorderThickness="2"  
+                CornerRadius="10"  
+                Padding="20">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*"/>
+                    <ColumnDefinition Width="3*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Lista po lewej -->
+                <ListBox x:Name="lista"  
+                         Grid.Column="0"  
+                         Margin="5"  
+                         FontSize="16"/>
+
+                <!-- Pola po prawej -->
+                <StackPanel Grid.Column="1"  
+                            Margin="20">
+
+                    <Label Content="Tytuł"  
+                           FontSize="18"/>
+
+                    <TextBox x:Name="txtTytul"  
+                             Height="45"  
+                             FontSize="16"  
+                             Margin="5"/>
+
+                    <Label Content="Termin"  
+                           FontSize="18"  
+                           Margin="0,15,0,0"/>
+
+                    <DatePicker x:Name="data"  
+                                Height="40"  
+                                FontSize="16"  
+                                Margin="5"/>
+
+                    <Button Content="Dodaj"  
+                            Height="60"  
+                            FontSize="20"  
+                            Margin="5,30,5,0"  
+                            Click="Dodaj_Click"/>
+
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>
