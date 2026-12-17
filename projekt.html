@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO APP</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+
+    body {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .container {
+      display: flex;
+      gap: 24px;
+      border: 2px solid #222;
+      padding: 20px;
+      border-radius: 8px;
+      min-height: 300px;
+    }
+
+    .list-section {
+      flex: 1;
+      border: 1px solid #444;
+      padding: 12px;
+      border-radius: 4px;
+    }
+
+    .list-section ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .list-section li {
+      padding: 8px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .form-section {
+      flex: 1.5;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: center;
+    }
+
+    .form-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .form-group label {
+      width: 70px;
+      font-size: 1.1rem;
+    }
+
+    .form-group input {
+      flex: 1;
+      padding: 8px 10px;
+      font-size: 1rem;
+      border: 1px solid #444;
+      border-radius: 4px;
+    }
+
+    button {
+      padding: 12px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      border: 2px solid #222;
+      background-color: #f4f4f4;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      background-color: #e2e2e2;
+    }
+  </style>
+</head>
+<body>
+  <h1>TODO APP</h1>
+
+  <div class="container">
+    <!-- Lewa strona: div > ul -->
+    <div class="list-section">
+      <ul id="todo-list"></ul>
+    </div>
+
+    <!-- Prawa strona: formularz -->
+    <form id="todo-form" class="form-section">
+      <div class="form-group">
+        <label for="title-input">Tytuł</label>
+        <input id="title-input" type="text" placeholder="Wpisz zadanie..." required />
+      </div>
+
+      <div class="form-group">
+        <label for="date-input">Termin</label>
+        <input id="date-input" type="date" required />
+      </div>
+
+      <button type="submit">Dodaj</button>
+    </form>
+  </div>
+
+  <!-- Skompilowany plik z TypeScript -->
+  <script src="app.js"></script>
+</body>
+</html>
